@@ -13,6 +13,18 @@
   },
   {
     "rank": 2,
+    "dollar_gain": 1.459999999999999,
+    "percent_gain": 17.21698113207546,
+    "product_id": 181271,
+    "printing": "Normal",
+    "card_name": "Dark Crisis Booster Pack - Worldwide English [Unlimited Edition]",
+    "set_name": "Dark Crisis",
+    "baseline_value": 8.48,
+    "current_value": 9.94,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 3,
     "dollar_gain": 0.5699999999999998,
     "percent_gain": 14.805194805194802,
     "product_id": 184337,
@@ -24,7 +36,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 3,
+    "rank": 4,
     "dollar_gain": 6.510000000000005,
     "percent_gain": 13.025210084033626,
     "product_id": 158173,
@@ -36,31 +48,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 4,
-    "dollar_gain": 0.6099999999999994,
-    "percent_gain": 10.553633217993069,
-    "product_id": 213512,
-    "printing": "Normal",
-    "card_name": "Invasion of Chaos Booster Pack - Worldwide English [Unlimited Edition]",
-    "set_name": "Invasion of Chaos (Worldwide English)",
-    "baseline_value": 5.78,
-    "current_value": 6.39,
-    "status": "UNCONFIRMED"
-  },
-  {
     "rank": 5,
-    "dollar_gain": 2.759999999999998,
-    "percent_gain": 10.117302052785917,
-    "product_id": 92542,
-    "printing": "Normal",
-    "card_name": "2014 Mega-Tin Fire Fists",
-    "set_name": "2014 Mega-Tins",
-    "baseline_value": 27.28,
-    "current_value": 30.04,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 6,
     "dollar_gain": 5.8700000000000045,
     "percent_gain": 9.692866578599743,
     "product_id": 185722,
@@ -72,7 +60,55 @@
     "status": "UNCONFIRMED"
   },
   {
+    "rank": 6,
+    "dollar_gain": 9.510000000000005,
+    "percent_gain": 8.027348695872377,
+    "product_id": 197026,
+    "printing": "Normal",
+    "card_name": "Legendary Duelists: Immortal Destiny Booster Box",
+    "set_name": "Legendary Duelists: Immortal Destiny",
+    "baseline_value": 118.47,
+    "current_value": 127.98,
+    "status": "UNCONFIRMED"
+  },
+  {
     "rank": 7,
+    "dollar_gain": 10.379999999999995,
+    "percent_gain": 7.47300215982721,
+    "product_id": 653377,
+    "printing": "Normal",
+    "card_name": "THE CHRONICLES DECK: The Fallen & the Virtuous (All-Foil Edition) Deck Display",
+    "set_name": "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
+    "baseline_value": 138.9,
+    "current_value": 149.28,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 8,
+    "dollar_gain": 1.75,
+    "percent_gain": 7.328308207705193,
+    "product_id": 715291,
+    "printing": "Normal",
+    "card_name": "Magnificent Monsters Box",
+    "set_name": "Magnificent Monsters",
+    "baseline_value": 23.88,
+    "current_value": 25.63,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 9,
+    "dollar_gain": 0.4299999999999997,
+    "percent_gain": 7.214765100671136,
+    "product_id": 213512,
+    "printing": "Normal",
+    "card_name": "Invasion of Chaos Booster Pack - Worldwide English [Unlimited Edition]",
+    "set_name": "Invasion of Chaos (Worldwide English)",
+    "baseline_value": 5.96,
+    "current_value": 6.39,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 10,
     "dollar_gain": 41.00999999999999,
     "percent_gain": 7.0596133652373,
     "product_id": 554800,
@@ -84,7 +120,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 8,
+    "rank": 11,
     "dollar_gain": 0.7400000000000002,
     "percent_gain": 6.883720930232561,
     "product_id": 129303,
@@ -96,79 +132,55 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 9,
-    "dollar_gain": 9.439999999999998,
-    "percent_gain": 6.870451237263462,
-    "product_id": 653377,
-    "printing": "Normal",
-    "card_name": "THE CHRONICLES DECK: The Fallen & the Virtuous (All-Foil Edition) Deck Display",
-    "set_name": "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
-    "baseline_value": 137.4,
-    "current_value": 146.84,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 10,
-    "dollar_gain": 1.4899999999999984,
-    "percent_gain": 6.249999999999994,
-    "product_id": 715291,
-    "printing": "Normal",
-    "card_name": "Magnificent Monsters Box",
-    "set_name": "Magnificent Monsters",
-    "baseline_value": 23.84,
-    "current_value": 25.33,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 11,
-    "dollar_gain": 1.8399999999999963,
-    "percent_gain": 5.174353205849258,
-    "product_id": 594707,
-    "printing": "Normal",
-    "card_name": "Maze of the Master Booster Box [1st Edition]",
-    "set_name": "Maze of the Master",
-    "baseline_value": 35.56,
-    "current_value": 37.4,
-    "status": "UNCONFIRMED"
-  },
-  {
     "rank": 12,
-    "dollar_gain": 4.320000000000007,
-    "percent_gain": 5.1606737546290855,
+    "dollar_gain": 5.1499999999999915,
+    "percent_gain": 6.108409441347399,
     "product_id": 668603,
     "printing": "Normal",
     "card_name": "Maze of Muertos Booster Box [1st Edition]",
     "set_name": "Maze of Muertos",
-    "baseline_value": 83.71,
-    "current_value": 88.03,
+    "baseline_value": 84.31,
+    "current_value": 89.46,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 13,
-    "dollar_gain": 4.38000000000001,
-    "percent_gain": 4.806320640842763,
-    "product_id": 248195,
+    "dollar_gain": 0.28000000000000025,
+    "percent_gain": 5.833333333333339,
+    "product_id": 257390,
     "printing": "Normal",
-    "card_name": "2021 Tin of Ancient Battles Case",
-    "set_name": "2021 Tin of Ancient Battles",
-    "baseline_value": 91.13,
-    "current_value": 95.51,
+    "card_name": "Battle of Chaos Booster Pack [1st Edition]",
+    "set_name": "Battle of Chaos",
+    "baseline_value": 4.8,
+    "current_value": 5.08,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 14,
-    "dollar_gain": 4.159999999999997,
-    "percent_gain": 4.8059149722735635,
+    "dollar_gain": 4.519999999999996,
+    "percent_gain": 5.221811460258776,
     "product_id": 691167,
     "printing": "Normal",
     "card_name": "Chaos Origins Booster Box [1st Edition]",
     "set_name": "Chaos Origins",
     "baseline_value": 86.56,
-    "current_value": 90.72,
+    "current_value": 91.08,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 15,
+    "dollar_gain": 0.9200000000000017,
+    "percent_gain": 4.606910365548331,
+    "product_id": 715296,
+    "printing": "Normal",
+    "card_name": "Magnificent Maestros Box",
+    "set_name": "Magnificent Maestros",
+    "baseline_value": 19.97,
+    "current_value": 20.89,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 16,
     "dollar_gain": 0.3200000000000003,
     "percent_gain": 4.341926729986436,
     "product_id": 276699,
@@ -180,43 +192,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 16,
-    "dollar_gain": 0.14000000000000012,
-    "percent_gain": 4.281345565749239,
-    "product_id": 542373,
-    "printing": "Normal",
-    "card_name": "The Infinite Forbidden Booster Pack [1st Edition]",
-    "set_name": "The Infinite Forbidden",
-    "baseline_value": 3.27,
-    "current_value": 3.41,
-    "status": "UNCONFIRMED"
-  },
-  {
     "rank": 17,
-    "dollar_gain": 2.1499999999999986,
-    "percent_gain": 4.263335316279989,
-    "product_id": 181266,
+    "dollar_gain": 0.16000000000000014,
+    "percent_gain": 4.312668463611864,
+    "product_id": 485800,
     "printing": "Normal",
-    "card_name": "The Legend of Blue-Eyes White Dragon Booster Pack - Worldwide English [Unlimited Edition]",
-    "set_name": "Legend of Blue Eyes White Dragon (Worldwide English)",
-    "baseline_value": 50.43,
-    "current_value": 52.58,
+    "card_name": "Battles of Legend: Monstrous Revenge Booster Pack",
+    "set_name": "Battles of Legend: Monstrous Revenge",
+    "baseline_value": 3.71,
+    "current_value": 3.87,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 18,
-    "dollar_gain": 0.8300000000000018,
-    "percent_gain": 4.137587238285154,
-    "product_id": 715296,
-    "printing": "Normal",
-    "card_name": "Magnificent Maestros Box",
-    "set_name": "Magnificent Maestros",
-    "baseline_value": 20.06,
-    "current_value": 20.89,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 19,
     "dollar_gain": 1.9600000000000009,
     "percent_gain": 3.820662768031191,
     "product_id": 194227,
@@ -228,19 +216,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 20,
-    "dollar_gain": 1.3400000000000034,
-    "percent_gain": 3.6965517241379406,
-    "product_id": 668392,
+    "rank": 19,
+    "dollar_gain": 2.049999999999997,
+    "percent_gain": 3.806164129223909,
+    "product_id": 678156,
     "printing": "Normal",
-    "card_name": "Legendary Modern Decks: Box Set",
-    "set_name": "Legendary Modern Decks 2026",
-    "baseline_value": 36.25,
-    "current_value": 37.59,
+    "card_name": "Blazing Dominion Booster Box [1st Edition]",
+    "set_name": "Blazing Dominion",
+    "baseline_value": 53.86,
+    "current_value": 55.91,
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 21,
+    "rank": 20,
     "dollar_gain": 8.579999999999984,
     "percent_gain": 3.691910499139408,
     "product_id": 493464,
@@ -252,7 +240,31 @@
     "status": "UNCONFIRMED"
   },
   {
+    "rank": 21,
+    "dollar_gain": 0.33999999999999986,
+    "percent_gain": 3.617021276595743,
+    "product_id": 663407,
+    "printing": "Normal",
+    "card_name": "THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition) Deck",
+    "set_name": "THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)",
+    "baseline_value": 9.4,
+    "current_value": 9.74,
+    "status": "UNCONFIRMED"
+  },
+  {
     "rank": 22,
+    "dollar_gain": 0.14000000000000012,
+    "percent_gain": 3.562340966921122,
+    "product_id": 264835,
+    "printing": "Normal",
+    "card_name": "Hidden Arsenal: Chapter 1 Pack [1st Edition]",
+    "set_name": "Hidden Arsenal: Chapter 1",
+    "baseline_value": 3.93,
+    "current_value": 4.07,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 23,
     "dollar_gain": 0.10000000000000009,
     "percent_gain": 3.4602076124567507,
     "product_id": 243715,
@@ -264,31 +276,31 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 23,
-    "dollar_gain": 0.3200000000000003,
-    "percent_gain": 3.407880724174657,
-    "product_id": 663407,
-    "printing": "Normal",
-    "card_name": "THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition) Deck",
-    "set_name": "THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)",
-    "baseline_value": 9.39,
-    "current_value": 9.71,
-    "status": "UNCONFIRMED"
-  },
-  {
     "rank": 24,
-    "dollar_gain": 0.15000000000000036,
-    "percent_gain": 3.1250000000000075,
-    "product_id": 257390,
+    "dollar_gain": 1.240000000000002,
+    "percent_gain": 3.429203539823015,
+    "product_id": 594707,
     "printing": "Normal",
-    "card_name": "Battle of Chaos Booster Pack [1st Edition]",
-    "set_name": "Battle of Chaos",
-    "baseline_value": 4.8,
-    "current_value": 4.95,
+    "card_name": "Maze of the Master Booster Box [1st Edition]",
+    "set_name": "Maze of the Master",
+    "baseline_value": 36.16,
+    "current_value": 37.4,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 25,
+    "dollar_gain": 3.1300000000000097,
+    "percent_gain": 3.3881792595800064,
+    "product_id": 248195,
+    "printing": "Normal",
+    "card_name": "2021 Tin of Ancient Battles Case",
+    "set_name": "2021 Tin of Ancient Battles",
+    "baseline_value": 92.38,
+    "current_value": 95.51,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 26,
     "dollar_gain": 0.11000000000000032,
     "percent_gain": 3.098591549295784,
     "product_id": 246445,
@@ -300,31 +312,43 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 26,
-    "dollar_gain": 0.11999999999999966,
-    "percent_gain": 3.08483290488431,
-    "product_id": 220330,
-    "printing": "Normal",
-    "card_name": "Phantom Rage Booster Pack [1st Edition]",
-    "set_name": "Phantom Rage",
-    "baseline_value": 3.89,
-    "current_value": 4.01,
-    "status": "UNCONFIRMED"
-  },
-  {
     "rank": 27,
-    "dollar_gain": 0.14000000000000057,
-    "percent_gain": 3.0769230769230895,
-    "product_id": 678648,
+    "dollar_gain": 0.10000000000000009,
+    "percent_gain": 3.021148036253779,
+    "product_id": 542373,
     "printing": "Normal",
-    "card_name": "Battles of Legend: Glorious Gallery Booster Pack [1st Edition]",
-    "set_name": "Battles of Legend: Glorious Gallery",
-    "baseline_value": 4.55,
-    "current_value": 4.69,
+    "card_name": "The Infinite Forbidden Booster Pack [1st Edition]",
+    "set_name": "The Infinite Forbidden",
+    "baseline_value": 3.31,
+    "current_value": 3.41,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 28,
+    "dollar_gain": 0.41999999999999993,
+    "percent_gain": 2.9787234042553186,
+    "product_id": 236387,
+    "printing": "Normal",
+    "card_name": "Egyptian God Deck: Slifer the Sky Dragon [1st Edition]",
+    "set_name": "Egyptian God Deck: Slifer the Sky Dragon",
+    "baseline_value": 14.1,
+    "current_value": 14.52,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 29,
+    "dollar_gain": 0.39000000000000057,
+    "percent_gain": 2.9017857142857184,
+    "product_id": 214404,
+    "printing": "Normal",
+    "card_name": "Toon Chaos Booster Pack [1st Edition]",
+    "set_name": "Toon Chaos",
+    "baseline_value": 13.44,
+    "current_value": 13.83,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 30,
     "dollar_gain": 2.3599999999999994,
     "percent_gain": 2.805849482820116,
     "product_id": 501639,
@@ -336,7 +360,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 29,
+    "rank": 31,
     "dollar_gain": 2.5900000000000034,
     "percent_gain": 2.736975589136641,
     "product_id": 209426,
@@ -348,7 +372,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 30,
+    "rank": 32,
     "dollar_gain": 1.8100000000000023,
     "percent_gain": 2.668042452830192,
     "product_id": 605130,
@@ -357,30 +381,6 @@
     "set_name": "Quarter Century Bonanza",
     "baseline_value": 67.84,
     "current_value": 69.65,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 31,
-    "dollar_gain": 0.1200000000000001,
-    "percent_gain": 2.6666666666666687,
-    "product_id": 130611,
-    "printing": "Normal",
-    "card_name": "Maximum Crisis Booster Pack",
-    "set_name": "Maximum Crisis",
-    "baseline_value": 4.5,
-    "current_value": 4.62,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 32,
-    "dollar_gain": 1.4299999999999997,
-    "percent_gain": 2.614259597806215,
-    "product_id": 123984,
-    "printing": "Normal",
-    "card_name": "Invasion: Vengeance Booster Box",
-    "set_name": "Invasion: Vengeance",
-    "baseline_value": 54.7,
-    "current_value": 56.13,
     "status": "UNCONFIRMED"
   },
   {
@@ -409,30 +409,54 @@
   },
   {
     "rank": 35,
-    "dollar_gain": 0.3000000000000007,
-    "percent_gain": 2.1276595744680904,
-    "product_id": 236387,
+    "dollar_gain": 0.23000000000000043,
+    "percent_gain": 2.2094140249759886,
+    "product_id": 575144,
     "printing": "Normal",
-    "card_name": "Egyptian God Deck: Slifer the Sky Dragon [1st Edition]",
-    "set_name": "Egyptian God Deck: Slifer the Sky Dragon",
-    "baseline_value": 14.1,
-    "current_value": 14.4,
+    "card_name": "Quarter Century Bonanza Booster Pack",
+    "set_name": "Quarter Century Bonanza",
+    "baseline_value": 10.41,
+    "current_value": 10.64,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 36,
-    "dollar_gain": 1.1200000000000045,
-    "percent_gain": 2.0656584286241326,
-    "product_id": 678156,
+    "dollar_gain": 0.9299999999999997,
+    "percent_gain": 2.190296749882241,
+    "product_id": 205301,
     "printing": "Normal",
-    "card_name": "Blazing Dominion Booster Box [1st Edition]",
-    "set_name": "Blazing Dominion",
-    "baseline_value": 54.22,
-    "current_value": 55.34,
+    "card_name": "The Dark Side of Dimensions Movie Pack: Secret Edition Box",
+    "set_name": "The Dark Side of Dimensions Movie Pack: Secret Edition",
+    "baseline_value": 42.46,
+    "current_value": 43.39,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 37,
+    "dollar_gain": 0.7600000000000051,
+    "percent_gain": 2.0590625846654165,
+    "product_id": 668392,
+    "printing": "Normal",
+    "card_name": "Legendary Modern Decks: Box Set",
+    "set_name": "Legendary Modern Decks 2026",
+    "baseline_value": 36.91,
+    "current_value": 37.67,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 38,
+    "dollar_gain": 0.06000000000000005,
+    "percent_gain": 1.986754966887419,
+    "product_id": 555698,
+    "printing": "Normal",
+    "card_name": "Rage of the Abyss Booster Pack [1st Edition]",
+    "set_name": "Rage of the Abyss",
+    "baseline_value": 3.02,
+    "current_value": 3.08,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 39,
     "dollar_gain": 0.13999999999999968,
     "percent_gain": 1.936376210235127,
     "product_id": 658870,
@@ -441,30 +465,6 @@
     "set_name": "Legendary Collection Kaiba (2020 Date Reprint)",
     "baseline_value": 7.23,
     "current_value": 7.37,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 38,
-    "dollar_gain": 0.06999999999999984,
-    "percent_gain": 1.8867924528301845,
-    "product_id": 485800,
-    "printing": "Normal",
-    "card_name": "Battles of Legend: Monstrous Revenge Booster Pack",
-    "set_name": "Battles of Legend: Monstrous Revenge",
-    "baseline_value": 3.71,
-    "current_value": 3.78,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 39,
-    "dollar_gain": 0.2400000000000002,
-    "percent_gain": 1.7857142857142874,
-    "product_id": 214404,
-    "printing": "Normal",
-    "card_name": "Toon Chaos Booster Pack [1st Edition]",
-    "set_name": "Toon Chaos",
-    "baseline_value": 13.44,
-    "current_value": 13.68,
     "status": "UNCONFIRMED"
   },
   {
@@ -493,42 +493,18 @@
   },
   {
     "rank": 42,
-    "dollar_gain": 2.7600000000000193,
-    "percent_gain": 1.6717141126590063,
-    "product_id": 282050,
+    "dollar_gain": 0.07000000000000028,
+    "percent_gain": 1.5151515151515214,
+    "product_id": 678648,
     "printing": "Normal",
-    "card_name": "Magnificent Mavens Box Display",
-    "set_name": "Magnificent Mavens",
-    "baseline_value": 165.1,
-    "current_value": 167.86,
+    "card_name": "Battles of Legend: Glorious Gallery Booster Pack [1st Edition]",
+    "set_name": "Battles of Legend: Glorious Gallery",
+    "baseline_value": 4.62,
+    "current_value": 4.69,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 43,
-    "dollar_gain": 0.25,
-    "percent_gain": 1.5832805573147564,
-    "product_id": 240558,
-    "printing": "Normal",
-    "card_name": "Cyber Strike Structure Deck [1st Edition]",
-    "set_name": "Structure Deck: Cyber Strike",
-    "baseline_value": 15.79,
-    "current_value": 16.04,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 44,
-    "dollar_gain": 0.7000000000000028,
-    "percent_gain": 1.529720279720286,
-    "product_id": 176846,
-    "printing": "Normal",
-    "card_name": "Legendary Hero Decks Collector's Set",
-    "set_name": "Legendary Hero Decks",
-    "baseline_value": 45.76,
-    "current_value": 46.46,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 45,
     "dollar_gain": 0.08000000000000007,
     "percent_gain": 1.5122873345935741,
     "product_id": 205306,
@@ -540,19 +516,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 46,
-    "dollar_gain": 0.11000000000000032,
-    "percent_gain": 1.3819095477386976,
-    "product_id": 605104,
+    "rank": 44,
+    "dollar_gain": 0.6799999999999997,
+    "percent_gain": 1.474734330947733,
+    "product_id": 176846,
     "printing": "Normal",
-    "card_name": "Quarter Century Stampede Booster Pack",
-    "set_name": "Quarter Century Stampede",
-    "baseline_value": 7.96,
-    "current_value": 8.07,
+    "card_name": "Legendary Hero Decks Collector's Set",
+    "set_name": "Legendary Hero Decks",
+    "baseline_value": 46.11,
+    "current_value": 46.79,
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 47,
+    "rank": 45,
     "dollar_gain": 0.17999999999999972,
     "percent_gain": 1.3761467889908234,
     "product_id": 27412,
@@ -564,7 +540,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 48,
+    "rank": 46,
     "dollar_gain": 0.8799999999999955,
     "percent_gain": 1.3702896293989342,
     "product_id": 628125,
@@ -576,7 +552,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 49,
+    "rank": 47,
     "dollar_gain": 0.14999999999999858,
     "percent_gain": 1.3368983957219125,
     "product_id": 497068,
@@ -588,7 +564,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 50,
+    "rank": 48,
     "dollar_gain": 0.3000000000000007,
     "percent_gain": 1.3134851138353796,
     "product_id": 620233,
@@ -600,7 +576,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 51,
+    "rank": 49,
     "dollar_gain": 0.3200000000000003,
     "percent_gain": 1.3002844372206432,
     "product_id": 260859,
@@ -612,7 +588,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 52,
+    "rank": 50,
     "dollar_gain": 0.8399999999999892,
     "percent_gain": 1.2494422132976188,
     "product_id": 169438,
@@ -624,43 +600,43 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 53,
-    "dollar_gain": 0.4200000000000017,
-    "percent_gain": 1.1938601478112612,
-    "product_id": 554330,
+    "rank": 51,
+    "dollar_gain": 0.1899999999999995,
+    "percent_gain": 1.1987381703470001,
+    "product_id": 240558,
     "printing": "Normal",
-    "card_name": "25th Anniversary Rarity Collection II Mini Box (Retail Exclusive)",
-    "set_name": "25th Anniversary Rarity Collection II",
-    "baseline_value": 35.18,
-    "current_value": 35.6,
+    "card_name": "Cyber Strike Structure Deck [1st Edition]",
+    "set_name": "Structure Deck: Cyber Strike",
+    "baseline_value": 15.85,
+    "current_value": 16.04,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 52,
+    "dollar_gain": 0.8599999999999994,
+    "percent_gain": 1.1873533066408937,
+    "product_id": 529790,
+    "printing": "Normal",
+    "card_name": "Battles of Legend: Chapter 1 Box Display",
+    "set_name": "Battles of Legend: Chapter 1",
+    "baseline_value": 72.43,
+    "current_value": 73.29,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 53,
+    "dollar_gain": 0.04999999999999982,
+    "percent_gain": 1.1737089201877893,
+    "product_id": 478084,
+    "printing": "Normal",
+    "card_name": "Invasion of Chaos Booster Pack (25th Anniversary Edition)",
+    "set_name": "Invasion of Chaos (25th Anniversary Edition)",
+    "baseline_value": 4.26,
+    "current_value": 4.31,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 54,
-    "dollar_gain": 0.490000000000002,
-    "percent_gain": 1.1540273198304334,
-    "product_id": 205301,
-    "printing": "Normal",
-    "card_name": "The Dark Side of Dimensions Movie Pack: Secret Edition Box",
-    "set_name": "The Dark Side of Dimensions Movie Pack: Secret Edition",
-    "baseline_value": 42.46,
-    "current_value": 42.95,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 55,
-    "dollar_gain": 0.11999999999999922,
-    "percent_gain": 1.1527377521613758,
-    "product_id": 575144,
-    "printing": "Normal",
-    "card_name": "Quarter Century Bonanza Booster Pack",
-    "set_name": "Quarter Century Bonanza",
-    "baseline_value": 10.41,
-    "current_value": 10.53,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 56,
     "dollar_gain": 0.08000000000000007,
     "percent_gain": 1.111111111111112,
     "product_id": 478056,
@@ -672,7 +648,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 57,
+    "rank": 55,
     "dollar_gain": 0.5,
     "percent_gain": 1.101079057476327,
     "product_id": 206235,
@@ -684,19 +660,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 58,
-    "dollar_gain": 0.6199999999999974,
-    "percent_gain": 1.0812696198116452,
-    "product_id": 628482,
+    "rank": 56,
+    "dollar_gain": 0.5700000000000003,
+    "percent_gain": 1.0959430878677183,
+    "product_id": 181266,
     "printing": "Normal",
-    "card_name": "Battles of Legend: Monster Mayhem Booster Box [1st Edition]",
-    "set_name": "Battles of Legend: Monster Mayhem",
-    "baseline_value": 57.34,
-    "current_value": 57.96,
+    "card_name": "The Legend of Blue-Eyes White Dragon Booster Pack - Worldwide English [Unlimited Edition]",
+    "set_name": "Legend of Blue Eyes White Dragon (Worldwide English)",
+    "baseline_value": 52.01,
+    "current_value": 52.58,
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 59,
+    "rank": 57,
     "dollar_gain": 0.0600000000000005,
     "percent_gain": 1.079136690647491,
     "product_id": 668604,
@@ -708,7 +684,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 60,
+    "rank": 58,
     "dollar_gain": 3.160000000000025,
     "percent_gain": 1.066450676656213,
     "product_id": 153333,
@@ -720,19 +696,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 61,
-    "dollar_gain": 0.029999999999999805,
-    "percent_gain": 0.993377483443702,
-    "product_id": 555698,
+    "rank": 59,
+    "dollar_gain": 1.6800000000000068,
+    "percent_gain": 1.0109519797809643,
+    "product_id": 282050,
     "printing": "Normal",
-    "card_name": "Rage of the Abyss Booster Pack [1st Edition]",
-    "set_name": "Rage of the Abyss",
-    "baseline_value": 3.02,
-    "current_value": 3.05,
+    "card_name": "Magnificent Mavens Box Display",
+    "set_name": "Magnificent Mavens",
+    "baseline_value": 166.18,
+    "current_value": 167.86,
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 62,
+    "rank": 60,
     "dollar_gain": 0.4799999999999969,
     "percent_gain": 0.9726443768996897,
     "product_id": 628279,
@@ -744,19 +720,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 63,
-    "dollar_gain": 0.040000000000000036,
-    "percent_gain": 0.9478672985782,
-    "product_id": 478084,
-    "printing": "Normal",
-    "card_name": "Invasion of Chaos Booster Pack (25th Anniversary Edition)",
-    "set_name": "Invasion of Chaos (25th Anniversary Edition)",
-    "baseline_value": 4.22,
-    "current_value": 4.26,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 64,
+    "rank": 61,
     "dollar_gain": 0.30999999999999517,
     "percent_gain": 0.9436834094368194,
     "product_id": 164615,
@@ -768,7 +732,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 65,
+    "rank": 62,
+    "dollar_gain": 0.040000000000000036,
+    "percent_gain": 0.873362445414848,
+    "product_id": 130611,
+    "printing": "Normal",
+    "card_name": "Maximum Crisis Booster Pack",
+    "set_name": "Maximum Crisis",
+    "baseline_value": 4.58,
+    "current_value": 4.62,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 63,
     "dollar_gain": 0.39000000000000057,
     "percent_gain": 0.8592200925313959,
     "product_id": 224347,
@@ -780,7 +756,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 66,
+    "rank": 64,
     "dollar_gain": 0.040000000000000036,
     "percent_gain": 0.8438818565400852,
     "product_id": 451304,
@@ -792,7 +768,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 67,
+    "rank": 65,
     "dollar_gain": 0.28000000000000114,
     "percent_gain": 0.8123005512039488,
     "product_id": 544442,
@@ -804,7 +780,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 68,
+    "rank": 66,
     "dollar_gain": 0.08000000000000007,
     "percent_gain": 0.6600660066006607,
     "product_id": 131083,
@@ -816,7 +792,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 69,
+    "rank": 67,
     "dollar_gain": 1.7699999999999818,
     "percent_gain": 0.6569424340273844,
     "product_id": 565623,
@@ -828,7 +804,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 70,
+    "rank": 68,
+    "dollar_gain": 0.15000000000000213,
+    "percent_gain": 0.642123287671242,
+    "product_id": 530881,
+    "printing": "Normal",
+    "card_name": "Speed Duel GX: Midterm Destruction Mini Box",
+    "set_name": "Speed Duel GX: Midterm Destruction",
+    "baseline_value": 23.36,
+    "current_value": 23.51,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 69,
     "dollar_gain": 0.05999999999999872,
     "percent_gain": 0.6342494714587602,
     "product_id": 527222,
@@ -840,67 +828,55 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 71,
-    "dollar_gain": 0.28999999999999915,
-    "percent_gain": 0.6077116512992438,
-    "product_id": 257383,
+    "rank": 70,
+    "dollar_gain": 0.02999999999999936,
+    "percent_gain": 0.568181818181806,
+    "product_id": 646455,
     "printing": "Normal",
-    "card_name": "The Grand Creators Booster Box [1st Edition]",
-    "set_name": "The Grand Creators",
-    "baseline_value": 47.72,
-    "current_value": 48.01,
+    "card_name": "Limited Pack World Championship 2025 Pack",
+    "set_name": "Limited Pack World Championship 2025",
+    "baseline_value": 5.28,
+    "current_value": 5.31,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 71,
+    "dollar_gain": 0.20000000000000284,
+    "percent_gain": 0.5649717514124375,
+    "product_id": 554330,
+    "printing": "Normal",
+    "card_name": "25th Anniversary Rarity Collection II Mini Box (Retail Exclusive)",
+    "set_name": "25th Anniversary Rarity Collection II",
+    "baseline_value": 35.4,
+    "current_value": 35.6,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 72,
-    "dollar_gain": 0.6400000000000006,
-    "percent_gain": 0.5881271825032169,
+    "dollar_gain": 0.6000000000000085,
+    "percent_gain": 0.551217271474514,
     "product_id": 668522,
     "printing": "Normal",
     "card_name": "Rarity Collection 5 Booster Box",
     "set_name": "Rarity Collection 5",
-    "baseline_value": 108.82,
-    "current_value": 109.46,
+    "baseline_value": 108.85,
+    "current_value": 109.45,
     "status": "UNCONFIRMED"
   },
   {
     "rank": 73,
-    "dollar_gain": 0.21000000000000085,
-    "percent_gain": 0.5636070853462181,
-    "product_id": 448631,
-    "printing": "Normal",
-    "card_name": "Amazing Defenders Booster Box [1st Edition]",
-    "set_name": "Amazing Defenders",
-    "baseline_value": 37.26,
-    "current_value": 37.47,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 74,
-    "dollar_gain": 0.37999999999999545,
-    "percent_gain": 0.5268996117581745,
-    "product_id": 276698,
-    "printing": "Normal",
-    "card_name": "Darkwing Blast Booster Box",
-    "set_name": "Darkwing Blast",
-    "baseline_value": 72.12,
-    "current_value": 72.5,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 75,
-    "dollar_gain": 0.16000000000000014,
-    "percent_gain": 0.519649236765184,
+    "dollar_gain": 0.15000000000000213,
+    "percent_gain": 0.48717115946736644,
     "product_id": 260854,
     "printing": "Normal",
     "card_name": "Ghosts From the Past: The 2nd Haunting Mini Box [1st Edition]",
     "set_name": "Ghosts From the Past: The 2nd Haunting",
     "baseline_value": 30.79,
-    "current_value": 30.95,
+    "current_value": 30.94,
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 76,
+    "rank": 74,
     "dollar_gain": 0.0799999999999983,
     "percent_gain": 0.4776119402984973,
     "product_id": 493308,
@@ -912,19 +888,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 77,
-    "dollar_gain": 0.14000000000000057,
-    "percent_gain": 0.42553191489361875,
-    "product_id": 490047,
+    "rank": 75,
+    "dollar_gain": 0.3499999999999943,
+    "percent_gain": 0.42148362235066744,
+    "product_id": 562065,
     "printing": "Normal",
-    "card_name": "Duelist Nexus Booster Box [1st Edition]",
-    "set_name": "Duelist Nexus",
-    "baseline_value": 32.9,
-    "current_value": 33.04,
+    "card_name": "Light of Destruction - Booster Box (2020 Date Reprint)",
+    "set_name": "Light of Destruction (2020 Date Reprint)",
+    "baseline_value": 83.04,
+    "current_value": 83.39,
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 78,
+    "rank": 76,
     "dollar_gain": 0.1699999999999946,
     "percent_gain": 0.38803926044280895,
     "product_id": 164652,
@@ -936,19 +912,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 79,
-    "dollar_gain": 0.019999999999999574,
-    "percent_gain": 0.3787878787878707,
-    "product_id": 646455,
-    "printing": "Normal",
-    "card_name": "Limited Pack World Championship 2025 Pack",
-    "set_name": "Limited Pack World Championship 2025",
-    "baseline_value": 5.28,
-    "current_value": 5.3,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 80,
+    "rank": 77,
     "dollar_gain": 0.1600000000000037,
     "percent_gain": 0.3692591737826072,
     "product_id": 217821,
@@ -960,19 +924,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 81,
-    "dollar_gain": 0.6100000000000136,
-    "percent_gain": 0.3609894662090269,
-    "product_id": 541573,
-    "printing": "Normal",
-    "card_name": "Battles of Legend: Terminal Revenge Booster Box",
-    "set_name": "Battles of Legend: Terminal Revenge",
-    "baseline_value": 168.98,
-    "current_value": 169.59,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 82,
+    "rank": 78,
     "dollar_gain": 0.14999999999999858,
     "percent_gain": 0.35005834305717287,
     "product_id": 564136,
@@ -984,7 +936,31 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 83,
+    "rank": 79,
+    "dollar_gain": 0.03999999999999915,
+    "percent_gain": 0.33112582781456246,
+    "product_id": 236385,
+    "printing": "Normal",
+    "card_name": "Egyptian God Deck: Obelisk the Tormentor [1st Edition]",
+    "set_name": "Egyptian God Deck: Obelisk the Tormentor",
+    "baseline_value": 12.08,
+    "current_value": 12.12,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 80,
+    "dollar_gain": 0.19000000000000483,
+    "percent_gain": 0.3299756860020925,
+    "product_id": 628482,
+    "printing": "Normal",
+    "card_name": "Battles of Legend: Monster Mayhem Booster Box [1st Edition]",
+    "set_name": "Battles of Legend: Monster Mayhem",
+    "baseline_value": 57.58,
+    "current_value": 57.77,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 81,
     "dollar_gain": 0.1699999999999946,
     "percent_gain": 0.3103888990323071,
     "product_id": 138115,
@@ -996,31 +972,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 84,
-    "dollar_gain": 0.23999999999999488,
-    "percent_gain": 0.2893309222423085,
-    "product_id": 562065,
+    "rank": 82,
+    "dollar_gain": 0.0799999999999983,
+    "percent_gain": 0.24271844660193656,
+    "product_id": 490047,
     "printing": "Normal",
-    "card_name": "Light of Destruction - Booster Box (2020 Date Reprint)",
-    "set_name": "Light of Destruction (2020 Date Reprint)",
-    "baseline_value": 82.95,
-    "current_value": 83.19,
+    "card_name": "Duelist Nexus Booster Box [1st Edition]",
+    "set_name": "Duelist Nexus",
+    "baseline_value": 32.96,
+    "current_value": 33.04,
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 85,
-    "dollar_gain": 0.10999999999999943,
-    "percent_gain": 0.271203155818539,
-    "product_id": 512533,
-    "printing": "Normal",
-    "card_name": "Valiant Smashers Booster Box [1st Edition]",
-    "set_name": "Valiant Smashers",
-    "baseline_value": 40.56,
-    "current_value": 40.67,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 86,
+    "rank": 83,
     "dollar_gain": 0.05999999999999872,
     "percent_gain": 0.23696682464454472,
     "product_id": 164613,
@@ -1032,7 +996,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 87,
+    "rank": 84,
     "dollar_gain": 0.11999999999999744,
     "percent_gain": 0.22831050228310015,
     "product_id": 241145,
@@ -1044,43 +1008,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 88,
-    "dollar_gain": 0.02999999999999936,
-    "percent_gain": 0.2238805970149206,
-    "product_id": 529789,
+    "rank": 85,
+    "dollar_gain": 0.11999999999999744,
+    "percent_gain": 0.2193784277879295,
+    "product_id": 123984,
     "printing": "Normal",
-    "card_name": "Battles of Legend: Chapter 1 Box",
-    "set_name": "Battles of Legend: Chapter 1",
-    "baseline_value": 13.4,
-    "current_value": 13.43,
+    "card_name": "Invasion: Vengeance Booster Box",
+    "set_name": "Invasion: Vengeance",
+    "baseline_value": 54.7,
+    "current_value": 54.82,
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 89,
-    "dollar_gain": 0.12999999999999545,
-    "percent_gain": 0.20488573680062325,
-    "product_id": 588104,
-    "printing": "Normal",
-    "card_name": "Blue-Eyes White Destiny Structure Deck Display",
-    "set_name": "Structure Deck: Blue-Eyes White Destiny",
-    "baseline_value": 63.45,
-    "current_value": 63.58,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 90,
-    "dollar_gain": 0.010000000000000675,
-    "percent_gain": 0.2028397565923058,
-    "product_id": 631994,
-    "printing": "Normal",
-    "card_name": "2025 Mega-Pack Mega Pack",
-    "set_name": "2025 Mega-Pack",
-    "baseline_value": 4.93,
-    "current_value": 4.94,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 91,
+    "rank": 86,
     "dollar_gain": 0.0799999999999983,
     "percent_gain": 0.19361084220715946,
     "product_id": 228256,
@@ -1092,7 +1032,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 92,
+    "rank": 87,
     "dollar_gain": 0.07000000000000028,
     "percent_gain": 0.17752979964494112,
     "product_id": 183523,
@@ -1104,7 +1044,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 93,
+    "rank": 88,
     "dollar_gain": 0.3499999999999943,
     "percent_gain": 0.1765536723163813,
     "product_id": 48165,
@@ -1116,7 +1056,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 94,
+    "rank": 89,
+    "dollar_gain": 0.25,
+    "percent_gain": 0.15749023560539246,
+    "product_id": 164641,
+    "printing": "Normal",
+    "card_name": "Dragon's Roar Structure Deck - 1st Edition",
+    "set_name": "Structure Deck: Dragon's Roar",
+    "baseline_value": 158.74,
+    "current_value": 158.99,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 90,
     "dollar_gain": 0.2300000000000182,
     "percent_gain": 0.1346210125841488,
     "product_id": 133736,
@@ -1128,7 +1080,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 95,
+    "rank": 91,
     "dollar_gain": 0.21000000000000796,
     "percent_gain": 0.12717253073336643,
     "product_id": 229657,
@@ -1140,31 +1092,19 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 96,
-    "dollar_gain": 0.22999999999998977,
-    "percent_gain": 0.10763758891800343,
-    "product_id": 694826,
+    "rank": 92,
+    "dollar_gain": 0.0799999999999983,
+    "percent_gain": 0.11695906432748286,
+    "product_id": 236330,
     "printing": "Normal",
-    "card_name": "Magnificent Monsters Display",
-    "set_name": "Magnificent Monsters",
-    "baseline_value": 213.68,
-    "current_value": 213.91,
+    "card_name": "King's Court Booster Box [1st Edition]",
+    "set_name": "King's Court",
+    "baseline_value": 68.4,
+    "current_value": 68.48,
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 97,
-    "dollar_gain": 0.12000000000000455,
-    "percent_gain": 0.09237875288683953,
-    "product_id": 501748,
-    "printing": "Normal",
-    "card_name": "25th Anniversary Rarity Collection Booster Box",
-    "set_name": "25th Anniversary Rarity Collection",
-    "baseline_value": 129.9,
-    "current_value": 130.02,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 98,
+    "rank": 93,
     "dollar_gain": 0.06999999999999318,
     "percent_gain": 0.07123956849174962,
     "product_id": 488583,
@@ -1176,7 +1116,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 99,
+    "rank": 94,
     "dollar_gain": 0.07000000000000739,
     "percent_gain": 0.07011920264450304,
     "product_id": 145608,
@@ -1188,15 +1128,75 @@
     "status": "UNCONFIRMED"
   },
   {
+    "rank": 95,
+    "dollar_gain": 0.07999999999998408,
+    "percent_gain": 0.061585835257878425,
+    "product_id": 501748,
+    "printing": "Normal",
+    "card_name": "25th Anniversary Rarity Collection Booster Box",
+    "set_name": "25th Anniversary Rarity Collection",
+    "baseline_value": 129.9,
+    "current_value": 129.98,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 96,
+    "dollar_gain": 0.04999999999999716,
+    "percent_gain": 0.05238893545682854,
+    "product_id": 488579,
+    "printing": "Normal",
+    "card_name": "Pharaoh's Servant Booster Box (25th Anniversary Edition)",
+    "set_name": "Pharaoh's Servant (25th Anniversary Edition)",
+    "baseline_value": 95.44,
+    "current_value": 95.49,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 97,
+    "dollar_gain": 0.00999999999999801,
+    "percent_gain": 0.041580041580033304,
+    "product_id": 216016,
+    "printing": "Normal",
+    "card_name": "Dragons Collide Structure Deck [Unlimited Edition]",
+    "set_name": "Structure Deck: Dragons Collide",
+    "baseline_value": 24.05,
+    "current_value": 24.06,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 98,
+    "dollar_gain": 0.020000000000003126,
+    "percent_gain": 0.032232070910561045,
+    "product_id": 282081,
+    "printing": "Normal",
+    "card_name": "Battles of Legend: Crystal Revenge Booster Box",
+    "set_name": "Battles of Legend: Crystal Revenge",
+    "baseline_value": 62.05,
+    "current_value": 62.07,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 99,
+    "dollar_gain": 0.08000000000004093,
+    "percent_gain": 0.03111871790883808,
+    "product_id": 510953,
+    "printing": "Normal",
+    "card_name": "The Pot Collection Box Set",
+    "set_name": "The Pot Collection",
+    "baseline_value": 257.08,
+    "current_value": 257.16,
+    "status": "UNCONFIRMED"
+  },
+  {
     "rank": 100,
     "dollar_gain": 0.03999999999999204,
-    "percent_gain": 0.05847953216373104,
-    "product_id": 236330,
+    "percent_gain": 0.0172838439268859,
+    "product_id": 488581,
     "printing": "Normal",
-    "card_name": "King's Court Booster Box [1st Edition]",
-    "set_name": "King's Court",
-    "baseline_value": 68.4,
-    "current_value": 68.44,
+    "card_name": "Legend of Blue Eyes White Dragon Booster Box (25th Anniversary Edition)",
+    "set_name": "Legend of Blue Eyes White Dragon (25th Anniversary Edition)",
+    "baseline_value": 231.43,
+    "current_value": 231.47,
     "status": "UNCONFIRMED"
   }
 ]
