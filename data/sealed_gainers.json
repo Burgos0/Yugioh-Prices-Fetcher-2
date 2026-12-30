@@ -1,14 +1,14 @@
 [
   {
     "rank": 1,
-    "dollar_gain": 8.57,
-    "percent_gain": 20.399904784575103,
+    "dollar_gain": 8.590000000000003,
+    "percent_gain": 20.44751249702453,
     "product_id": 711263,
     "printing": "Normal",
     "card_name": "Beyond the Brave Booster Box [1st Edition]",
     "set_name": "Beyond the Brave",
     "baseline_value": 42.01,
-    "current_value": 50.58,
+    "current_value": 50.6,
     "status": "CONFIRMED"
   },
   {
@@ -61,14 +61,14 @@
   },
   {
     "rank": 6,
-    "dollar_gain": 6.759999999999998,
-    "percent_gain": 14.83432082510423,
+    "dollar_gain": 6.75,
+    "percent_gain": 14.812376563528638,
     "product_id": 713238,
     "printing": "Normal",
     "card_name": "Glorious Victors Booster Box [1st Edition]",
     "set_name": "Glorious Victors",
     "baseline_value": 45.57,
-    "current_value": 52.33,
+    "current_value": 52.32,
     "status": "UNCONFIRMED"
   },
   {
@@ -133,18 +133,6 @@
   },
   {
     "rank": 12,
-    "dollar_gain": 4.319999999999993,
-    "percent_gain": 5.544147843942496,
-    "product_id": 216848,
-    "printing": "Normal",
-    "card_name": "Rise of the Duelist Booster Box [1st Edition]",
-    "set_name": "Rise of the Duelist",
-    "baseline_value": 77.92,
-    "current_value": 82.24,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 13,
     "dollar_gain": 0.6899999999999995,
     "percent_gain": 5.1224944320712655,
     "product_id": 509131,
@@ -156,7 +144,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 14,
+    "rank": 13,
     "dollar_gain": 2.719999999999999,
     "percent_gain": 5.024939959357101,
     "product_id": 123984,
@@ -168,7 +156,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 15,
+    "rank": 14,
     "dollar_gain": 13.0,
     "percent_gain": 4.711510582777616,
     "product_id": 565623,
@@ -180,7 +168,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 16,
+    "rank": 15,
     "dollar_gain": 1.6600000000000037,
     "percent_gain": 4.524393567729637,
     "product_id": 283526,
@@ -192,7 +180,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 17,
+    "rank": 16,
     "dollar_gain": 2.910000000000011,
     "percent_gain": 4.275011018069651,
     "product_id": 169438,
@@ -204,7 +192,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 18,
+    "rank": 17,
     "dollar_gain": 1.1700000000000017,
     "percent_gain": 4.256093124772651,
     "product_id": 215262,
@@ -216,7 +204,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 19,
+    "rank": 18,
     "dollar_gain": 3.230000000000004,
     "percent_gain": 3.782644337744471,
     "product_id": 691167,
@@ -228,7 +216,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 20,
+    "rank": 19,
     "dollar_gain": 1.6699999999999946,
     "percent_gain": 3.6510712724092578,
     "product_id": 163861,
@@ -240,7 +228,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 21,
+    "rank": 20,
     "dollar_gain": 1.8200000000000003,
     "percent_gain": 3.474608629247805,
     "product_id": 216719,
@@ -252,7 +240,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 22,
+    "rank": 21,
     "dollar_gain": 1.6700000000000017,
     "percent_gain": 3.3737373737373773,
     "product_id": 131076,
@@ -264,7 +252,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 23,
+    "rank": 22,
     "dollar_gain": 0.16999999999999993,
     "percent_gain": 2.8380634390651074,
     "product_id": 478127,
@@ -276,7 +264,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 24,
+    "rank": 23,
     "dollar_gain": 0.5600000000000023,
     "percent_gain": 2.8140703517588057,
     "product_id": 715296,
@@ -288,7 +276,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 25,
+    "rank": 24,
     "dollar_gain": 6.830000000000041,
     "percent_gain": 2.547176847915283,
     "product_id": 544443,
@@ -297,6 +285,18 @@
     "set_name": "25th Anniversary Tin: Dueling Mirrors",
     "baseline_value": 268.14,
     "current_value": 274.97,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 25,
+    "dollar_gain": 1.7999999999999972,
+    "percent_gain": 2.310061601642707,
+    "product_id": 216848,
+    "printing": "Normal",
+    "card_name": "Rise of the Duelist Booster Box [1st Edition]",
+    "set_name": "Rise of the Duelist",
+    "baseline_value": 77.92,
+    "current_value": 79.72,
     "status": "UNCONFIRMED"
   },
   {
@@ -397,18 +397,6 @@
   },
   {
     "rank": 34,
-    "dollar_gain": 0.2400000000000002,
-    "percent_gain": 1.7328519855595685,
-    "product_id": 588110,
-    "printing": "Normal",
-    "card_name": "Blue-Eyes White Destiny Structure Deck",
-    "set_name": "Structure Deck: Blue-Eyes White Destiny",
-    "baseline_value": 13.85,
-    "current_value": 14.09,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 35,
     "dollar_gain": 0.4400000000000013,
     "percent_gain": 1.639955273947079,
     "product_id": 194714,
@@ -417,6 +405,18 @@
     "set_name": "Structure Deck: Dinosmasher's Fury",
     "baseline_value": 26.83,
     "current_value": 27.27,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 35,
+    "dollar_gain": 0.22000000000000064,
+    "percent_gain": 1.5884476534296075,
+    "product_id": 588110,
+    "printing": "Normal",
+    "card_name": "Blue-Eyes White Destiny Structure Deck",
+    "set_name": "Structure Deck: Blue-Eyes White Destiny",
+    "baseline_value": 13.85,
+    "current_value": 14.07,
     "status": "UNCONFIRMED"
   },
   {
@@ -457,18 +457,6 @@
   },
   {
     "rank": 39,
-    "dollar_gain": 0.20000000000000107,
-    "percent_gain": 1.4357501794687801,
-    "product_id": 497067,
-    "printing": "Normal",
-    "card_name": "Egyptian God Deck: Slifer the Sky Dragon [Unlimited Edition]",
-    "set_name": "Egyptian God Deck: Slifer the Sky Dragon",
-    "baseline_value": 13.93,
-    "current_value": 14.13,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 40,
     "dollar_gain": 2.3300000000000125,
     "percent_gain": 1.3575715201305205,
     "product_id": 229435,
@@ -480,7 +468,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 41,
+    "rank": 40,
     "dollar_gain": 0.09999999999999964,
     "percent_gain": 1.356852103120755,
     "product_id": 658870,
@@ -489,6 +477,18 @@
     "set_name": "Legendary Collection Kaiba (2020 Date Reprint)",
     "baseline_value": 7.37,
     "current_value": 7.47,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 41,
+    "dollar_gain": 0.17999999999999972,
+    "percent_gain": 1.2921751615218933,
+    "product_id": 497067,
+    "printing": "Normal",
+    "card_name": "Egyptian God Deck: Slifer the Sky Dragon [Unlimited Edition]",
+    "set_name": "Egyptian God Deck: Slifer the Sky Dragon",
+    "baseline_value": 13.93,
+    "current_value": 14.11,
     "status": "UNCONFIRMED"
   },
   {
@@ -769,14 +769,14 @@
   },
   {
     "rank": 65,
-    "dollar_gain": 1.25,
-    "percent_gain": 0.5124210871525785,
+    "dollar_gain": 1.2299999999999898,
+    "percent_gain": 0.5042223497581331,
     "product_id": 694826,
     "printing": "Normal",
     "card_name": "Magnificent Monsters Display",
     "set_name": "Magnificent Monsters",
     "baseline_value": 243.94,
-    "current_value": 245.19,
+    "current_value": 245.17,
     "status": "UNCONFIRMED"
   },
   {
@@ -817,14 +817,14 @@
   },
   {
     "rank": 69,
-    "dollar_gain": 0.6299999999999955,
-    "percent_gain": 0.42470001348253705,
+    "dollar_gain": 0.6599999999999966,
+    "percent_gain": 0.4449238236483731,
     "product_id": 711214,
     "printing": "Normal",
     "card_name": "Magnificent Maestros Display",
     "set_name": "Magnificent Maestros",
     "baseline_value": 148.34,
-    "current_value": 148.97,
+    "current_value": 149.0,
     "status": "UNCONFIRMED"
   },
   {
@@ -1021,18 +1021,6 @@
   },
   {
     "rank": 86,
-    "dollar_gain": 0.1599999999999966,
-    "percent_gain": 0.20080321285140132,
-    "product_id": 518873,
-    "printing": "Normal",
-    "card_name": "Phantom Nightmare Booster Box [1st Edition]",
-    "set_name": "Phantom Nightmare",
-    "baseline_value": 79.68,
-    "current_value": 79.84,
-    "status": "UNCONFIRMED"
-  },
-  {
-    "rank": 87,
     "dollar_gain": 0.09000000000000341,
     "percent_gain": 0.1700037778617367,
     "product_id": 194227,
@@ -1044,7 +1032,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 88,
+    "rank": 87,
     "dollar_gain": 0.07000000000000028,
     "percent_gain": 0.15161360190600018,
     "product_id": 206235,
@@ -1056,7 +1044,7 @@
     "status": "UNCONFIRMED"
   },
   {
-    "rank": 89,
+    "rank": 88,
     "dollar_gain": 0.060000000000002274,
     "percent_gain": 0.151324085750321,
     "product_id": 586058,
@@ -1065,6 +1053,18 @@
     "set_name": "Speed Duel: Battle City Finals",
     "baseline_value": 39.65,
     "current_value": 39.71,
+    "status": "UNCONFIRMED"
+  },
+  {
+    "rank": 89,
+    "dollar_gain": 0.10999999999999943,
+    "percent_gain": 0.13805220883534064,
+    "product_id": 518873,
+    "printing": "Normal",
+    "card_name": "Phantom Nightmare Booster Box [1st Edition]",
+    "set_name": "Phantom Nightmare",
+    "baseline_value": 79.68,
+    "current_value": 79.79,
     "status": "UNCONFIRMED"
   },
   {

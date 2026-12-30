@@ -25,6 +25,18 @@
   },
   {
     "rank": 3,
+    "dollar_gain": 1.42,
+    "percent_gain": 51.44927536231884,
+    "product_id": 735819,
+    "printing": "1st Edition",
+    "card_name": "Return Journey to the Light \"Zenet\"",
+    "set_name": "Glorious Victors",
+    "baseline_value": 2.76,
+    "current_value": 4.18,
+    "status": "CONFIRMED"
+  },
+  {
+    "rank": 4,
     "dollar_gain": 2.4099999999999993,
     "percent_gain": 50.95137420718814,
     "product_id": 735817,
@@ -36,7 +48,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 4,
+    "rank": 5,
     "dollar_gain": 1.1999999999999997,
     "percent_gain": 50.209205020920486,
     "product_id": 34961,
@@ -45,18 +57,6 @@
     "set_name": "The Shining Darkness",
     "baseline_value": 2.39,
     "current_value": 3.59,
-    "status": "CONFIRMED"
-  },
-  {
-    "rank": 5,
-    "dollar_gain": 1.2999999999999998,
-    "percent_gain": 47.10144927536232,
-    "product_id": 735819,
-    "printing": "1st Edition",
-    "card_name": "Return Journey to the Light \"Zenet\"",
-    "set_name": "Glorious Victors",
-    "baseline_value": 2.76,
-    "current_value": 4.06,
     "status": "CONFIRMED"
   },
   {
@@ -157,6 +157,18 @@
   },
   {
     "rank": 14,
+    "dollar_gain": 0.7600000000000002,
+    "percent_gain": 30.64516129032259,
+    "product_id": 674792,
+    "printing": "1st Edition",
+    "card_name": "Zalen the Shackled Dragon",
+    "set_name": "Burst Protocol",
+    "baseline_value": 2.48,
+    "current_value": 3.24,
+    "status": "CONFIRMED"
+  },
+  {
+    "rank": 15,
     "dollar_gain": 22.290000000000006,
     "percent_gain": 25.26637950578101,
     "product_id": 703787,
@@ -168,7 +180,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 15,
+    "rank": 16,
     "dollar_gain": 0.5499999999999998,
     "percent_gain": 24.444444444444436,
     "product_id": 250389,
@@ -180,7 +192,19 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 16,
+    "rank": 17,
+    "dollar_gain": 1.7400000000000002,
+    "percent_gain": 22.924901185770754,
+    "product_id": 600100,
+    "printing": "1st Edition",
+    "card_name": "Amazoness Call",
+    "set_name": "Speed Duel: Battle City Finals",
+    "baseline_value": 7.59,
+    "current_value": 9.33,
+    "status": "CONFIRMED"
+  },
+  {
+    "rank": 18,
     "dollar_gain": 1.7100000000000009,
     "percent_gain": 22.80000000000001,
     "product_id": 731597,
@@ -192,7 +216,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 17,
+    "rank": 19,
     "dollar_gain": 10.07,
     "percent_gain": 22.664866081476482,
     "product_id": 58796,
@@ -204,19 +228,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 18,
-    "dollar_gain": 0.3800000000000001,
-    "percent_gain": 22.619047619047628,
-    "product_id": 500340,
-    "printing": "1st Edition",
-    "card_name": "Elemental HERO Flame Wingman - Infernal Rage",
-    "set_name": "Battles of Legend: Monstrous Revenge",
-    "baseline_value": 1.68,
-    "current_value": 2.06,
-    "status": "CONFIRMED"
-  },
-  {
-    "rank": 19,
+    "rank": 20,
     "dollar_gain": 0.75,
     "percent_gain": 22.52252252252252,
     "product_id": 199550,
@@ -228,7 +240,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 20,
+    "rank": 21,
     "dollar_gain": 1.0300000000000002,
     "percent_gain": 22.19827586206897,
     "product_id": 193635,
@@ -240,7 +252,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 21,
+    "rank": 22,
     "dollar_gain": 2.2300000000000004,
     "percent_gain": 21.927236971484763,
     "product_id": 194637,
@@ -252,7 +264,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 22,
+    "rank": 23,
     "dollar_gain": 1.959999999999999,
     "percent_gain": 21.609702315325237,
     "product_id": 487206,
@@ -264,7 +276,19 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 23,
+    "rank": 24,
+    "dollar_gain": 0.3600000000000001,
+    "percent_gain": 21.428571428571434,
+    "product_id": 500340,
+    "printing": "1st Edition",
+    "card_name": "Elemental HERO Flame Wingman - Infernal Rage",
+    "set_name": "Battles of Legend: Monstrous Revenge",
+    "baseline_value": 1.68,
+    "current_value": 2.04,
+    "status": "CONFIRMED"
+  },
+  {
+    "rank": 25,
     "dollar_gain": 8.439999999999998,
     "percent_gain": 21.388748099341097,
     "product_id": 731114,
@@ -276,7 +300,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 24,
+    "rank": 26,
     "dollar_gain": 1.6600000000000001,
     "percent_gain": 21.36422136422137,
     "product_id": 702384,
@@ -288,7 +312,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 25,
+    "rank": 27,
     "dollar_gain": 1.950000000000001,
     "percent_gain": 21.05831533477323,
     "product_id": 210551,
@@ -300,7 +324,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 26,
+    "rank": 28,
     "dollar_gain": 0.8500000000000005,
     "percent_gain": 20.53140096618359,
     "product_id": 22448,
@@ -312,7 +336,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 27,
+    "rank": 29,
     "dollar_gain": 5.130000000000003,
     "percent_gain": 20.00000000000001,
     "product_id": 23277,
@@ -324,7 +348,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 28,
+    "rank": 30,
     "dollar_gain": 0.7700000000000005,
     "percent_gain": 19.642857142857157,
     "product_id": 626871,
@@ -336,19 +360,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 29,
-    "dollar_gain": 1.4800000000000004,
-    "percent_gain": 19.49934123847168,
-    "product_id": 600100,
-    "printing": "1st Edition",
-    "card_name": "Amazoness Call",
-    "set_name": "Speed Duel: Battle City Finals",
-    "baseline_value": 7.59,
-    "current_value": 9.07,
-    "status": "CONFIRMED"
-  },
-  {
-    "rank": 30,
+    "rank": 31,
     "dollar_gain": 0.3600000000000003,
     "percent_gain": 19.148936170212785,
     "product_id": 71702,
@@ -357,18 +369,6 @@
     "set_name": "Legendary Collection 4: Joey's World",
     "baseline_value": 1.88,
     "current_value": 2.24,
-    "status": "CONFIRMED"
-  },
-  {
-    "rank": 31,
-    "dollar_gain": 0.4700000000000002,
-    "percent_gain": 18.951612903225815,
-    "product_id": 674792,
-    "printing": "1st Edition",
-    "card_name": "Zalen the Shackled Dragon",
-    "set_name": "Burst Protocol",
-    "baseline_value": 2.48,
-    "current_value": 2.95,
     "status": "CONFIRMED"
   },
   {
@@ -541,18 +541,6 @@
   },
   {
     "rank": 46,
-    "dollar_gain": 0.5799999999999996,
-    "percent_gain": 14.910025706940862,
-    "product_id": 731473,
-    "printing": "1st Edition",
-    "card_name": "Deep-Eyes White Dragon, the Blue Abyss",
-    "set_name": "Magnificent Maestros",
-    "baseline_value": 3.89,
-    "current_value": 4.47,
-    "status": "CONFIRMED"
-  },
-  {
-    "rank": 47,
     "dollar_gain": 0.2999999999999998,
     "percent_gain": 14.851485148514843,
     "product_id": 124750,
@@ -564,7 +552,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 48,
+    "rank": 47,
     "dollar_gain": 0.6499999999999995,
     "percent_gain": 14.639639639639626,
     "product_id": 82678,
@@ -576,7 +564,7 @@
     "status": "CONFIRMED"
   },
   {
-    "rank": 49,
+    "rank": 48,
     "dollar_gain": 0.30000000000000027,
     "percent_gain": 14.49275362318842,
     "product_id": 80952,
@@ -585,6 +573,18 @@
     "set_name": "Duel Terminal 1",
     "baseline_value": 2.07,
     "current_value": 2.37,
+    "status": "CONFIRMED"
+  },
+  {
+    "rank": 49,
+    "dollar_gain": 0.96,
+    "percent_gain": 14.3928035982009,
+    "product_id": 82711,
+    "printing": "1st Edition",
+    "card_name": "Artifact Ignition",
+    "set_name": "Primal Origin",
+    "baseline_value": 6.67,
+    "current_value": 7.63,
     "status": "CONFIRMED"
   },
   {
