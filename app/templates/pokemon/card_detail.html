@@ -1,0 +1,87 @@
+{% extends "pokemon/base.html" %}
+
+{% block title %}{{ card.card_name }} | {{ site_name }}{% endblock %}
+
+{% block content %}
+<div class="content-wrapper">
+    <h1>{{ card.card_name }}</h1>
+
+    <p>{{ card.set_name }}{% if card.card_number %} · #{{ card.card_number }}{% endif %}{% if card.rarity %} · {{ card.rarity }}{% endif %}</p>
+    <p>Printing: {{ card.printing }}</p>
+
+    <a class="buy-button" href="{{ card.product_id|tcgplayer_url }}"
+       target="_blank" rel="sponsored nofollow noopener">Buy on TCGplayer ↗</a>
+
+    <p class="card-history-meta">
+        ${{ "%.2f"|format(card.baseline_value) }} a week ago → ${{ "%.2f"|format(card.current_value) }} now
+        (+{{ "%.2f"|format(card.percent_gain) }}%)<br>
+        {% if pokemon_last_updated %}Last updated: {{ pokemon_last_updated }}{% endif %}
+    </p>
+
+<div style="
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    margin-top: 30px;
+">
+
+    <div>
+        <img
+            src="https://product-images.tcgplayer.com/fit-in/400x400/{{ card.product_id }}.jpg"
+            alt="{{ card.card_name }}"
+            style="
+                width: 280px;
+                max-width: 100%;
+                height: auto;
+                border-radius: 8px;
+            "
+        >
+    </div>
+
+    <div style="flex: 1 1 300px; min-width: 0; max-width: 900px;">
+        <canvas id="priceChart"></canvas>
+    </div>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    const dates = {{ dates | tojson }};
+    const prices = {{ prices | tojson }};
+
+    new Chart(document.getElementById('priceChart'), {
+        type: 'line',
+        data: {
+            labels: dates,
+            datasets: [{
+                label: 'Market Price',
+                data: prices,
+                borderWidth: 3,
+                tension: 0.25
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                title: {
+                    display: true,
+                    text: 'Price History (last 45 days)'
+                }
+            },
+            scales: {
+                y: {
+                    ticks: {
+                        callback: function(value) {
+                            return '$' + value;
+                        }
+                    }
+                }
+            }
+        }
+    });
+</script>
+{% endblock %}

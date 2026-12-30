@@ -13,3 +13,10 @@ site/
 
 # Generated social media posts
 social/out/
+
+# Pokémon: database lives in GitHub Releases (scripts/pokemon_snapshot.py);
+# archive cache and research scratch files are local only.
+data/pokemon.db
+data/pokemon_archive_cache/
+data/research/
+.venv/

@@ -59,5 +59,7 @@ def create_app():
 
     from app.routes import bp
     app.register_blueprint(bp)
+    from app.pokemon_routes import pokemon_bp
+    app.register_blueprint(pokemon_bp)
 
     return app

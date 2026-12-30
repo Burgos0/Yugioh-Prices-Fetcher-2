@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ site_name }} | Pokémon Card Price Movers{% endblock %}</title>
+    <meta name="description" content="Daily Pokémon card price movers from TCGplayer market data, filtered to confirmed moves only.">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="impact-site-verification" value="0793ee41-38a9-47e6-a71c-892b6e43c65f">
+    <script data-goatcounter="https://tcgtrending.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+    <header>
+        <h1><a href="{{ url_for('main.index') }}" class="site-title">{{ site_name }}</a></h1>
+        <p class="subtitle">Confirmed Pokémon price movers, updated daily</p>
+
+        <nav class="game-switch" aria-label="Choose a game">
+            <a href="{{ url_for('main.index') }}" class="game-btn">Yu-Gi-Oh!</a>
+            <a href="{{ url_for('pokemon.top_gainers') }}" class="game-btn active">Pokémon</a>
+        </nav>
+
+        <nav class="main-nav">
+            <a href="{{ url_for('pokemon.top_gainers') }}"
+               class="nav-btn {% if list_name == 'top_gainers' %}active{% endif %}">
+                📈 Top Gainers
+            </a>
+            <a href="{{ url_for('pokemon.penny_gainers') }}"
+               class="nav-btn {% if list_name == 'penny_gainers' %}active{% endif %}">
+                🪙 Penny Gainers
+            </a>
+        </nav>
+    </header>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>
+            {% if pokemon_last_updated %}Last updated: {{ pokemon_last_updated }}.{% else %}Data updated daily.{% endif %}
+            Prices from TCGplayer market data.
+        </p>
+        <p class="legal">
+            Some links on this site may be affiliate links; we may earn a commission at no extra cost to you.
+            Not financial advice: card prices are volatile, so do your own research.
+            {{ site_name }} is not affiliated with or endorsed by Nintendo, The Pokémon Company or TCGplayer.
+            Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc.
+        </p>
+    </footer>
+</body>
+</html>

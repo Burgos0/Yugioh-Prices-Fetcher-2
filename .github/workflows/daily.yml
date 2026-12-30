@@ -84,6 +84,57 @@ jobs:
           git add data/top_gainers.json data/sealed_gainers.json data/early_movers_all_years.json data/early_movers_2007_onward.json
           git diff --cached --quiet || (git commit -m "Update top_gainers.json and early_movers caches" && git push)
 
+      # ---- Pokémon section ------------------------------------------------
+      # Runs only after every Yu-Gi-Oh data step above is finished. Each step
+      # has continue-on-error and a time limit, so a Pokémon problem can never
+      # block or break the Yu-Gi-Oh update or the site deploy. If Pokémon
+      # fails, the site is still published with the last committed Pokémon
+      # lists (data/pokemon_movers.json), which show their own older date.
+      - name: "Pokemon: restore database"
+        id: pokemon_restore
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m scripts.pokemon_snapshot restore
+
+      - name: "Pokemon: fetch prices"
+        id: pokemon_fetch
+        continue-on-error: true
+        timeout-minutes: 30
+        run: |
+          python -m scripts.pokemon_fetch
+
+      - name: "Pokemon: build lists"
+        id: pokemon_gainers
+        if: steps.pokemon_fetch.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          python -m scripts.pokemon_gainers
+
+      - name: "Pokemon: save database (keeps the 3 newest copies)"
+        id: pokemon_publish
+        if: steps.pokemon_fetch.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m scripts.pokemon_snapshot publish
+
+      - name: "Pokemon: commit lists"
+        id: pokemon_commit
+        if: steps.pokemon_gainers.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add data/pokemon_movers.json
+          git diff --cached --quiet || (git commit -m "Update Pokemon movers" && git push)
+
       # Publish the public site (tcgtrending.com) only when fresh gainers exist,
       # so a failed analysis never overwrites the live site with stale data.
       - name: Build static site
@@ -114,4 +165,12 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && (steps.top_gainers.outcome != 'success' || steps.early_movers.outcome != 'success')
         run: |
           echo "::error::Analysis failed (top_gainers=${{ steps.top_gainers.outcome }}, early_movers=${{ steps.early_movers.outcome }}). The fetched database snapshot was still published, but stale/partial display caches were NOT committed. Marking this workflow run as failed."
+          exit 1
+
+      # Last step, after the site is deployed: make a Pokémon failure visible
+      # (red run) without having blocked anything above.
+      - name: "Pokemon: report a failed step"
+        if: always() && (steps.pokemon_restore.outcome == 'failure' || steps.pokemon_fetch.outcome == 'failure' || steps.pokemon_gainers.outcome == 'failure' || steps.pokemon_publish.outcome == 'failure' || steps.pokemon_commit.outcome == 'failure')
+        run: |
+          echo "::error::A Pokemon step failed (restore=${{ steps.pokemon_restore.outcome }}, fetch=${{ steps.pokemon_fetch.outcome }}, lists=${{ steps.pokemon_gainers.outcome }}, save=${{ steps.pokemon_publish.outcome }}, commit=${{ steps.pokemon_commit.outcome }}). The Yu-Gi-Oh update and site deploy were not affected."
           exit 1
