@@ -1,0 +1,93 @@
+{% extends "pokemon/base.html" %}
+
+{% block title %}{{ site_name }} | Pokémon {{ page.title }}{% endblock %}
+
+{% block content %}
+<div class="content-wrapper">
+    <div class="list-heading">
+        <h2>Pokémon {{ page.title }}</h2>
+        <p class="last-updated">
+            {% if pokemon_last_updated %}Last updated: <strong>{{ pokemon_last_updated }}</strong>{% else %}Not updated yet{% endif %}
+        </p>
+    </div>
+    <p class="list-blurb">{{ page.blurb }}</p>
+
+    {% if rows %}
+    <div class="table-wrapper">
+        <table class="gainers-table">
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Image</th>
+                    <th>Card Name</th>
+                    <th>Set</th>
+                    <th>Printing</th>
+                    <th class="num"><span class="label-full">Current Price</span><span class="label-short">Price</span></th>
+                    <th class="num"><span class="label-full">Gain (%)</span><span class="label-short">%</span></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for row in rows %}
+                <tr class="status-{{ row.status|lower }}">
+
+                    <td class="rank">
+                        {{ loop.index }}
+                    </td>
+
+                    <td class="card-image">
+                        <img
+                            src="https://product-images.tcgplayer.com/fit-in/100x100/{{ row.product_id }}.jpg"
+                            alt="{{ row.card_name }}"
+                            style="width: 60px; height: auto; border-radius: 4px;"
+                            loading="lazy"
+                        >
+                    </td>
+
+                    <td class="card-name">
+                        <a href="{{ url_for('pokemon.card_page', product_id=row.product_id, printing_slug_value=row.printing|printing_slug) }}">
+                            {{ row.card_name }}
+                        </a>
+                        <a class="buy-link" href="{{ row.product_id|tcgplayer_url }}"
+                           target="_blank" rel="sponsored nofollow noopener">Buy on TCGplayer ↗</a>
+                    </td>
+
+                    <td class="set-name">
+                        {{ row.set_name }}
+                        <span class="mobile-printing">{{ row.printing }}</span>
+                    </td>
+
+                    <td class="printing">
+                        {{ row.printing }}
+                    </td>
+
+                    <td class="price">
+                        ${{ "%.2f"|format(row.current_value) }}
+                    </td>
+
+                    <td class="percent">
+                        {{ "%.2f"|format(row.percent_gain) }}%
+                    </td>
+
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <div class="summary">
+        <p>
+            <strong>{{ rows|length }} confirmed {{ page.title|lower }}</strong>
+            | Analysis period: ~7 days ago vs recent 3-day average
+        </p>
+    </div>
+
+    {% else %}
+
+    <div class="no-data">
+        <p>{{ page.empty }}</p>
+    </div>
+
+    {% endif %}
+</div>
+{% endblock %}

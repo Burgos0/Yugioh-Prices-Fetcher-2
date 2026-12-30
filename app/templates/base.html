@@ -14,6 +14,11 @@
         <h1><a href="{{ url_for('main.index') }}" class="site-title">{{ site_name }}</a></h1>
         <p class="subtitle">Confirmed Yu-Gi-Oh! price movers, updated daily</p>
 
+        <nav class="game-switch" aria-label="Choose a game">
+            <a href="{{ url_for('main.index') }}" class="game-btn active">Yu-Gi-Oh!</a>
+            <a href="{{ url_for('pokemon.top_gainers') }}" class="game-btn">Pokémon</a>
+        </nav>
+
         <nav class="main-nav">
             <a href="{{ url_for('main.index') }}"
                class="nav-btn {% if request.path == url_for('main.index') %}active{% endif %}">

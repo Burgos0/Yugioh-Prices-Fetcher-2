@@ -437,3 +437,32 @@ footer .legal {
 @media (max-width: 600px) {
     .buy-link { font-size: 0.72rem; white-space: normal; }
 }
+
+/* Game switcher (Yu-Gi-Oh! / Pokémon) */
+.game-switch {
+    display: inline-flex;
+    margin-top: 1rem;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 999px;
+    overflow: hidden;
+}
+.game-btn {
+    padding: 0.4rem 1.1rem;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.game-btn:hover { background: rgba(255, 255, 255, 0.2); }
+.game-btn.active { background: white; color: #2c3e50; }
+
+/* Pokémon list heading with its own "last updated" date */
+.list-heading {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+}
+.list-heading .last-updated { font-size: 0.9rem; color: #666; }
+.list-blurb { margin: 0.25rem 0 1rem; font-size: 0.9rem; color: #666; }
